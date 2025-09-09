@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Futebol",
+    "image": "assets/images/futebol.png",
+    "description": "Modalidade em que duas equipes competem para marcar gols usando os pés, em partidas emocionantes e estratégicas.",
+    "popularity": 100
+  },
+  {
+    "id": 2,
+    "name": "Basquete",
+    "image": "assets/images/basquete.png",
+    "description": "Jogo dinâmico em que equipes buscam pontuar ao lançar a bola em uma cesta elevada, exigindo habilidade e agilidade.",
+    "popularity": 60
+  },
+  {
+    "id": 3,
+    "name": "Tênis",
+    "image": "assets/images/tenis.png",
+    "description": "Duelo esportivo onde jogadores utilizam raquetes para trocar bolas sobre uma rede, buscando pontos em cada jogada.",
+    "popularity": 60
+  },
+  {
+    "id": 4,
+    "name": "Beisebol",
+    "image": "assets/images/beisebol.png",
+    "description": "Esporte tático em que times alternam entre ataque e defesa, tentando conquistar pontos ao avançar por quatro bases.",
+    "popularity": 30
+  },
+  {
+    "id": 5,
+    "name": "Vôlei",
+    "image": "assets/images/volei.png",
+    "description": "Disputa entre equipes que se enfrentam com passes e cortadas, buscando colocar a bola no chão do lado adversário.",
+    "popularity": 80
+  }
+]
